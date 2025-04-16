@@ -1,3 +1,6 @@
-2025-04-16:
-attending: bmabma
-action points: blabla
+# 2025-04-16:
+
+- attending: toto, tata
+- action points:
+   - blabla
+   - bloblo
